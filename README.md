@@ -303,14 +303,31 @@ Se logró una galería fotográfica dinámica, responsive e interactiva, que per
 - Comprobación del diseño del pie de página.
 - Pruebas de navegación desde un celular real.
 
-### Próximos pasos
+## Avances del 01/12/2026 - Finalización y publicación
 
-- Completar la documentación final del proyecto.
-- Actualizar el repositorio de GitHub.
+- Corrección del eslogan del pie de página en dispositivos móviles.
+- Revisión de la visualización de las reseñas de Google.
+- Actualización del repositorio mediante Git y GitHub.
+- Configuración de GitHub Pages.
+- Publicación del sitio desde la rama main.
+- Verificación del acceso mediante HTTPS.
+- Pruebas integrales desde el enlace público.
+- Finalización del desarrollo del sitio web.
+
+## Posibles mejoras futuras
+
+- Creación de una base de datos de clientes vinculada con la página web.
+- Desarrollo de un software interno de gestión para La Gran Pata Gaucha.
+- Implementación de Meta Pixel y estrategias de remarketing.
+- Optimización del posicionamiento en buscadores (SEO).
+- Incorporación de un dominio propio.
+
+## Próximos pasos
+
+- Finalizar el seguimiento de tareas en Trello.
 - Preparar la presentación en PowerPoint.
-- Elaborar el guion para el video de defensa.
-- Preparar la entrega final del proyecto.
-
+- Elaborar el guion del video de defensa.
+- Realizar la entrega final de la Práctica Profesionalizante.
 
 
 
