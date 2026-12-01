@@ -725,3 +725,126 @@ overflow: hidden;
     right: 10px;
 }
 }
+/* Diseño del pie de página */
+.footer-principal {
+    background-color: #503725;
+    color: #f7ead6;
+    text-align: center;
+    padding: 35px 20px 20px;
+    margin-top: 30px;
+    box-shadow: none;
+background: linear-gradient(to bottom, #f3efe6 0px, #503725 30px);
+}
+
+.footer-principal h3 {
+    color: #f7ead6;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.footer-eslogan {
+    color: #dec5a4;
+    font-style: italic;
+    white-space: normal;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    padding: 0 10px;
+}
+
+.footer-principal p {
+    margin-bottom: 12px;
+}
+
+/* Iconos de redes sociales */
+.footer-redes {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin: 15px 0;
+}
+
+.footer-redes a {
+    color: #dec5a4;
+    font-size: 30px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.footer-redes a:hover {
+    color: #ffffff;
+    transform: scale(1.15);
+}
+
+/* Línea divisoria y derechos reservados */
+.footer-principal hr {
+    border-color: #dec5a4;
+    max-width: 800px;
+    margin: 20px auto;
+    
+}
+
+.footer-derechos {
+    font-size: 13px;
+    color: #dec5a4;
+}
+
+/* Adaptación del pie de página a celulares */
+@media (max-width: 768px) {
+    .footer-principal h3 {
+        font-size: 22px;
+    }
+
+    .footer-principal {
+        padding: 25px 15px 20px;
+    }
+
+}
+
+/* Distribución de las columnas del pie de página */
+.footer-columnas {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 100px;
+    margin: 25px auto;
+    max-width: 900px;
+}
+
+.footer-contacto,
+.footer-social {
+    flex: 1;
+}
+
+.footer-columnas h4 {
+    color: #f7ead6;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* Enlace de consultas y reservas */
+.footer-contacto a {
+    color: #dec5a4;
+    text-decoration: none;
+}
+
+.footer-contacto a:hover {
+    color: #ffffff;
+}
+
+/* Unificación del color de las redes sociales */
+.footer-principal .footer-redes .bi-instagram,
+.footer-principal .footer-redes .bi-facebook {
+    color: #dec5a4;
+}
+
+.footer-principal .footer-redes a:hover i {
+    color: #ffffff;
+}
+
+/* Adaptación de las columnas a celulares */
+@media (max-width: 768px) {
+    .footer-columnas {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+}

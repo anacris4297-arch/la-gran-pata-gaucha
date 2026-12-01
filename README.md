@@ -14,14 +14,82 @@ La página presenta nuestros principales servicios y productos para eventos, com
 - Git y GitHub
 - JavaScript
 - JSON
+## Estructura del proyecto
+
+El proyecto se encuentra organizado en archivos
+independientes para facilitar su mantenimiento,
+actualización y escalabilidad.
+
+### Archivos principales
+
+- `index.html`: estructura y contenido principal del sitio.
+- `style.css`: estilos, colores, tipografías y diseño responsive.
+- `productos.js`: generación dinámica de las tarjetas de productos.
+- `productos.json`: almacenamiento de los datos de los productos.
+- `servicios.js`: generación dinámica de la sección de servicios.
+- `servicios.json`: almacenamiento de la información de los servicios.
+- `galeria.js`: carga dinámica de fotografías y funcionamiento del visor de imágenes.
+- `galeria.json`: almacenamiento de las rutas de las fotografías.
+- `formulario.js`: gestión del formulario de presupuestos, validaciones y envío de datos mediante WhatsApp.
+- `README.md`: documentación técnica e historial de avances del proyecto.
+- `.gitignore`: exclusión de archivos locales del repositorio de Git.
+
+### Recursos multimedia
+
+- `img/`: carpeta que contiene las imágenes y el video utilizados en el sitio web.
+- `img/galeria/`: fotografías de productos y eventos del emprendimiento.
+
+### Copias de seguridad
+
+Se mantienen copias de seguridad locales excluidas
+del repositorio mediante el archivo `.gitignore`.
 
 ## Secciones del sitio
 
-- Inicio
-- Nosotros
-- Productos
-- Servicios
-- Contacto por WhatsApp
+- Inicio con video de presentación.
+- Nosotros y nuestra historia.
+- Catálogo dinámico de productos.
+- Nuestros servicios.
+- Galería fotográfica de eventos.
+- Reseñas de clientes de Google.
+- Formulario de solicitud de presupuestos.
+- Contacto mediante WhatsApp.
+- Pie de página con ubicación y redes sociales.
+
+## Funcionalidades implementadas
+
+- Menú de navegación adaptable a dispositivos móviles.
+- Video de presentación del emprendimiento.
+- Carruseles interactivos de imágenes.
+- Catálogo de productos generado dinámicamente mediante JavaScript y JSON.
+- Presentación dinámica de servicios con información desplegable.
+- Galería fotográfica con ampliación y navegación entre imágenes.
+- Integración de reseñas reales de Google mediante SociableKIT.
+- Formulario de solicitud de presupuestos con validación de datos.
+- Restricción de fechas anteriores al día actual.
+- Envío de solicitudes de presupuesto mediante WhatsApp.
+- Botones de consulta con mensajes personalizados.
+- Botón flotante de WhatsApp.
+- Enlaces a Instagram y Facebook.
+- Diseño responsive para computadoras, tablets y celulares.
+- Pie de página personalizado con información de contacto.
+
+## Instrucciones para ejecutar el proyecto
+
+1. Descargar o clonar el repositorio desde GitHub.
+2. Abrir la carpeta del proyecto en Visual Studio Code.
+3. Instalar la extensión Live Server.
+4. Abrir el archivo index.html.
+5. Ejecutar el sitio mediante Live Server.
+6. Visualizar la página en el navegador.
+
+Se recomienda utilizar un servidor local para
+permitir la carga de los archivos JSON mediante
+la función fetch() de JavaScript.
+
+Se requiere conexión a Internet para utilizar
+los recursos externos de Bootstrap, las reseñas
+de Google y los enlaces a WhatsApp y redes sociales.
 
 ## Autora
 
@@ -34,9 +102,13 @@ Desarrollar un sitio web para La Gran Pata Gaucha que permita presentar el empre
 
 ## Estado del proyecto
 
-🚧 Proyecto en desarrollo.
+El desarrollo funcional y visual del sitio web
+se encuentra finalizado.
 
-Actualmente se está trabajando en el diseño, organización de contenidos, presentación de productos y adaptación visual del sitio.
+Actualmente, el proyecto está en la etapa de
+revisión final, documentación técnica, pruebas
+de funcionamiento y preparación de la entrega
+de la Práctica Profesionalizante.
 
 ## Historial de avances
 
@@ -203,6 +275,33 @@ Se logró una galería fotográfica dinámica, responsive e interactiva, que per
 - Verificación del funcionamiento del formulario de solicitud de presupuesto.
 - Comprobación de los botones de consulta de productos y servicios.
 - Pruebas de funcionamiento en escritorio y vista móvil.
+- Rediseño completo del pie de página.
+- Incorporación de un degradado superior para suavizar la transición entre secciones.
+- Distribución de la información de contacto y redes sociales en dos columnas.
+- Unificación de los colores de los iconos de Instagram y Facebook.
+- Incorporación de un enlace de consultas y reservas con mensaje personalizado de WhatsApp.
+- Adaptación del pie de página a dispositivos móviles.
+- Comprobación del sitio desde un celular real mediante Live Server.
+- Actualización de las tareas realizadas en Trello.
+- Ampliación de la documentación técnica del proyecto.
+
+## Pruebas de funcionamiento realizadas
+
+- Navegación entre las diferentes secciones.
+- Reproducción del video de portada.
+- Carga dinámica de productos y servicios.
+- Funcionamiento de los carruseles.
+- Visualización y ampliación de fotografías.
+- Visualización de las reseñas de Google.
+- Funcionamiento de los enlaces a WhatsApp.
+- Validación de campos obligatorios.
+- Validación del correo electrónico y teléfono.
+- Validación de la cantidad mínima de invitados.
+- Restricción de fechas anteriores al día actual.
+- Generación de mensajes de solicitud de presupuesto.
+- Visualización en computadoras y dispositivos móviles.
+- Comprobación del diseño del pie de página.
+- Pruebas de navegación desde un celular real.
 
 ### Próximos pasos
 
